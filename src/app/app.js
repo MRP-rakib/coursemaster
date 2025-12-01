@@ -15,6 +15,7 @@ app.get('/', (_req, res) => {
 })
 
 app.use('/api/auth/user',authRouter)
+app.use('/api/auth/admin',authRouter)
 app.use(notFoundErrorHandler)
 app.use(errorHandler)
 module.exports = app
